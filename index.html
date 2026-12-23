@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GadgetMode drone page preview</title>
+<meta name="claude:search" content="Preview of a dark neon drone filming services page for an online gadget store. Lists aerial photo and video services, three priced packages, a booking calendar to request a flying day, how booking works, and drone buying advice.">
+<style>body{margin:0;background:#05070f;padding:12px}</style></head><body>
+<!-- GadgetMode: Drone Filming Services page. Paste into Shopify Page content via "Show HTML" (<> button). All styles scoped to .gm-drone -->
+<div class="gm-drone">
+<style>
+.gm-drone{--bg:#0b0f1f;--card:#141a33;--ink:#f4f6ff;--muted:#a9b0d6;--cyan:#22e4ff;--pink:#ff3db8;--lime:#b6ff3b;font-family:"Inter","Segoe UI",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);border-radius:28px;overflow:hidden;line-height:1.55;margin:0 auto;max-width:1200px}
+.gm-drone *{box-sizing:border-box}
+.gm-drone a{color:inherit;text-decoration:none}
+.gm-hero{position:relative;padding:72px 28px 64px;text-align:center;background:radial-gradient(circle at 15% 20%,rgba(34,228,255,.35),transparent 45%),radial-gradient(circle at 85% 30%,rgba(255,61,184,.35),transparent 45%),radial-gradient(circle at 50% 110%,rgba(182,255,59,.25),transparent 50%)}
+.gm-tag{display:inline-block;padding:6px 16px;border:1px solid rgba(255,255,255,.25);border-radius:999px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime);margin-bottom:18px}
+.gm-hero h1{font-size:clamp(36px,7vw,72px);line-height:1.02;margin:0 0 18px;font-weight:900;letter-spacing:-.02em;color:var(--ink)}
+.gm-grad{background:linear-gradient(90deg,var(--cyan),var(--pink),var(--lime));-webkit-background-clip:text;background-clip:text;color:transparent}
+.gm-hero p{max-width:640px;margin:0 auto 30px;color:var(--muted);font-size:18px}
+.gm-btn{display:inline-block;padding:16px 30px;border-radius:999px;font-weight:800;background:linear-gradient(90deg,var(--cyan),var(--pink));color:#0b0f1f!important;box-shadow:0 10px 30px rgba(255,61,184,.35);transition:transform .2s}
+.gm-btn:hover{transform:translateY(-3px) scale(1.03)}
+.gm-btn.ghost{background:transparent;border:2px solid var(--cyan);color:var(--cyan)!important;box-shadow:none;margin-left:10px}
+.gm-drone-icon{font-size:56px;display:inline-block;animation:gmfloat 3s ease-in-out infinite}
+@keyframes gmfloat{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-12px) rotate(4deg)}}
+.gm-sec{padding:56px 28px}
+.gm-sec h2{font-size:clamp(28px,4.5vw,44px);margin:0 0 10px;font-weight:900;letter-spacing:-.01em;color:var(--ink)}
+.gm-sec .gm-sub{color:var(--muted);margin:0 0 32px;max-width:680px}
+.gm-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.gm-card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:24px;transition:transform .2s,border-color .2s}
+.gm-card:hover{transform:translateY(-6px);border-color:var(--cyan)}
+.gm-card .ic{font-size:34px}
+.gm-card h3{margin:10px 0 6px;font-size:20px;color:var(--ink)}
+.gm-card p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.gm-from{font-weight:800;color:var(--lime)}
+.gm-price{position:relative;text-align:center;padding:32px 24px}
+.gm-price .amt{font-size:48px;font-weight:900;margin:8px 0;color:var(--ink)}
+.gm-price ul{list-style:none;padding:0;margin:14px 0 0;color:var(--muted);font-size:15px}
+.gm-price li{padding:6px 0;border-top:1px dashed rgba(255,255,255,.1)}
+.gm-pop{border:2px solid var(--pink);box-shadow:0 0 40px rgba(255,61,184,.25)}
+.gm-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--pink);color:#fff;font-size:12px;font-weight:800;padding:5px 14px;border-radius:999px;text-transform:uppercase;letter-spacing:.08em}
+.gm-steps{counter-reset:s;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.gm-step{background:var(--card);border-radius:22px;padding:24px;border-left:4px solid var(--cyan)}
+.gm-step:before{counter-increment:s;content:"0" counter(s);font-size:34px;font-weight:900;color:var(--cyan);display:block}
+.gm-step h3{margin:6px 0;font-size:18px;color:var(--ink)}
+.gm-step p{margin:0;color:var(--muted);font-size:15px}
+.gm-notice{margin-top:22px;padding:18px 22px;border-radius:18px;background:rgba(182,255,59,.1);border:1px solid var(--lime);color:var(--ink);font-weight:600}
+.gm-story{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center}
+.gm-big{font-size:clamp(56px,10vw,110px);font-weight:900;line-height:1}
+.gm-cta{text-align:center;padding:64px 28px;background:linear-gradient(135deg,rgba(34,228,255,.25),rgba(255,61,184,.25))}
+.gm-cta h2{font-size:clamp(30px,5vw,50px);margin:0 0 12px;font-weight:900;color:var(--ink)}
+.gm-fine{text-align:center;color:var(--muted);font-size:13px;padding:18px 28px 28px}
+@media(max-width:600px){.gm-btn.ghost{margin:12px 0 0}.gm-sec{padding:44px 18px}.gm-hero{padding:56px 18px}}
+</style>
+
+<section class="gm-hero">
+  <div class="gm-drone-icon">🚁</div><br>
+  <span class="gm-tag">New at GadgetMode</span>
+  <h1>Your world, <span class="gm-grad">from above.</span></h1>
+  <p>Aerial photos and video for homes, properties, businesses and special places. Shot by someone who's been obsessed with flying for as long as he can remember.</p>
+  <a class="gm-btn" href="/pages/contact">Get a quote</a>
+  <a class="gm-btn ghost" href="#gm-packages">See packages</a>
+</section>
+
+<section class="gm-sec">
+  <h2>What we can fly for you</h2>
+  <p class="gm-sub">From a single house to a whole project, here's how a drone can help.</p>
+  <div class="gm-grid">
+    <div class="gm-card"><div class="ic">🏡</div><h3>Property &amp; estate shoots</h3><p>Stand-out aerial photos and video for sales and lettings listings.</p><span class="gm-from">from £149</span></div>
+    <div class="gm-card"><div class="ic">🌴</div><h3>Holiday lets &amp; Airbnb</h3><p>Show off the location, the garden and the views guests book for.</p><span class="gm-from">from £249</span></div>
+    <div class="gm-card"><div class="ic">🏠</div><h3>Roof &amp; gutter check photos</h3><p>Close-up aerial photos of your roof, chimney and gutters, with no ladders needed. A visual check, not a survey.</p><span class="gm-from">from £99</span></div>
+    <div class="gm-card"><div class="ic">🏗️</div><h3>Build &amp; renovation progress</h3><p>Regular aerial updates of your extension, new build or site.</p><span class="gm-from">from £129 / visit</span></div>
+    <div class="gm-card"><div class="ic">📱</div><h3>Business &amp; social reels</h3><p>Punchy vertical drone reels for Instagram, TikTok and your website.</p><span class="gm-from">from £199</span></div>
+    <div class="gm-card"><div class="ic">🎉</div><h3>Events &amp; special places</h3><p>Venues, gardens, landscapes and celebrations, planned around safety rules.</p><span class="gm-from">quote on request</span></div>
+    <div class="gm-card" style="border:2px dashed var(--lime)"><div class="ic">✨</div><h3>Got another idea?</h3><p>Farms, land, boats, golf courses, music videos, surveys of hard-to-reach spots… If it can be filmed from the air, ask us. Every job depends on location, permissions, safety and weather.</p><a class="gm-from" href="/pages/contact">Tell us your idea →</a></div>
+  </div>
+</section>
+
+<section class="gm-sec" id="gm-packages">
+  <h2>Simple <span class="gm-grad">packages</span></h2>
+  <p class="gm-sub">Introductory prices. Travel within London &amp; the South East included.</p>
+  <div class="gm-grid">
+    <div class="gm-card gm-price"><h3>Aerial Photos</h3><div class="amt">£149</div><ul><li>10–15 edited aerial photos</li><li>Perfect for listings</li><li>Delivered in 5 working days</li></ul></div>
+    <div class="gm-card gm-price gm-pop"><span class="gm-badge">Most popular</span><h3>Photos + Video</h3><div class="amt">£249</div><ul><li>Everything in Aerial Photos</li><li>60–90 sec edited video</li><li>Ready for Rightmove &amp; Zoopla</li></ul></div>
+    <div class="gm-card gm-price"><h3>Premium Showcase</h3><div class="amt">£349</div><ul><li>Photos + full video</li><li>Vertical reel for social media</li><li>Great for agents &amp; holiday lets</li></ul></div>
+  </div>
+</section>
+
+<section class="gm-sec" id="gm-book">
+<style>
+.gm-book{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+.gm-cal{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:20px}
+.gm-calhd{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.gm-calhd b{font-size:20px;color:var(--ink)}
+.gm-calhd button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.gm-calhd button:disabled{opacity:.25;cursor:default}
+.gm-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center}
+.gm-days span{font-size:12px;color:var(--muted);padding:4px 0}
+.gm-days button{aspect-ratio:1;border-radius:12px;border:1px solid transparent;background:rgba(255,255,255,.05);color:var(--ink);font-size:15px;font-weight:700;cursor:pointer;min-height:40px}
+.gm-days button:hover:not(:disabled){border-color:var(--cyan)}
+.gm-days button:disabled{background:transparent;color:rgba(255,255,255,.2);cursor:default;font-weight:400}
+.gm-days button.sel{background:linear-gradient(135deg,var(--cyan),var(--pink));color:#0b0f1f}
+.gm-key{margin-top:12px;font-size:13px;color:var(--muted)}
+.gm-form{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:20px;display:grid;gap:12px}
+.gm-form label{font-size:13px;color:var(--muted);display:grid;gap:6px}
+.gm-form input,.gm-form select,.gm-form textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:#0b0f1f;color:var(--ink);width:100%}
+.gm-form input:focus,.gm-form select:focus,.gm-form textarea:focus{outline:2px solid var(--cyan);border-color:transparent}
+.gm-two{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.gm-picked{font-size:18px;font-weight:800;color:var(--lime)}
+.gm-form button[type=submit]{border:0;cursor:pointer;font-size:16px;width:100%}
+.gm-msg{display:none;padding:16px;border-radius:14px;background:rgba(182,255,59,.12);border:1px solid var(--lime);color:var(--ink);font-weight:600}
+</style>
+  <h2>Pick your <span class="gm-grad">flying day</span></h2>
+  <p class="gm-sub">Choose a date at least 7 days ahead and send your booking request. We'll confirm within 48 hours, weather permitting. No payment is taken now.</p>
+  <div class="gm-book">
+    <div class="gm-cal">
+      <div class="gm-calhd"><button type="button" id="gm-prev" aria-label="Previous month">‹</button><b id="gm-month"></b><button type="button" id="gm-next" aria-label="Next month">›</button></div>
+      <div class="gm-days" id="gm-days"></div>
+      <div class="gm-key">Greyed-out dates are too soon. We need at least a week's notice to plan each flight.</div>
+    </div>
+    <form class="gm-form" id="gm-form" method="post" action="/contact#contact_form" accept-charset="UTF-8">
+      <input type="hidden" name="form_type" value="contact"><input type="hidden" name="utf8" value="✓">
+      <input type="hidden" name="contact[Booking type]" value="Drone filming request">
+      <input type="hidden" name="contact[Preferred date]" id="gm-date">
+      <div>Your date: <span class="gm-picked" id="gm-picked">tap a date on the calendar</span></div>
+      <div class="gm-two">
+        <label>Time of day<select name="contact[Time of day]" id="gm-time"><option>Morning</option><option>Afternoon</option><option>Golden hour (sunset)</option><option>Flexible</option></select></label>
+        <label>Package<select name="contact[Package]" id="gm-pack"><option>Aerial Photos £149</option><option selected>Photos + Video £249</option><option>Premium Showcase £349</option><option>Roof &amp; gutter check from £99</option><option>Build progress from £129</option><option>Social reel from £199</option><option>Beginner session £49</option><option>Something else (tell us below)</option></select></label>
+      </div>
+      <div class="gm-two">
+        <label>Your name<input name="contact[name]" id="gm-name" required autocomplete="name"></label>
+        <label>Phone<input name="contact[Phone]" id="gm-phone" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="gm-two">
+        <label>Email<input name="contact[email]" id="gm-email" type="email" required autocomplete="email"></label>
+        <label>Postcode of the location<input name="contact[Postcode]" id="gm-post" required></label>
+      </div>
+      <label>What would you like filmed?<textarea name="contact[body]" id="gm-notes" rows="3"></textarea></label>
+      <button type="submit" class="gm-btn">Send booking request</button>
+      <div class="gm-msg" id="gm-msg">Thanks! Your request is in. We'll confirm your date within 48 hours.</div>
+    </form>
+  </div>
+</section>
+
+<section class="gm-sec">
+  <h2>How it works</h2>
+  <div class="gm-steps">
+    <div class="gm-step"><h3>Tell us the plan</h3><p>Address, what you'd like filmed, and your preferred dates.</p></div>
+    <div class="gm-step"><h3>We check everything</h3><p>Airspace, permissions, weather and the site, before every flight.</p></div>
+    <div class="gm-step"><h3>We fly</h3><p>If it's not safe to fly on the day, we move the date at no cost.</p></div>
+    <div class="gm-step"><h3>You get the footage</h3><p>Edited photos and video within 5 working days.</p></div>
+  </div>
+  <div class="gm-notice">⏱️ Please give us 1–2 weeks' notice. Safe, legal flying takes proper planning.</div>
+</section>
+
+<section class="gm-sec">
+  <div class="gm-story">
+    <div><div class="gm-big gm-grad">20+</div><p class="gm-sub" style="margin:0">hours of flying training, and counting.</p></div>
+    <div>
+      <h2>Drones are my passion</h2>
+      <p class="gm-sub">I've always wanted to fly. GadgetMode started with gadgets, and drones are the ones I love most. Now I'm putting that passion to work: filming for you, and helping you fly your own.</p>
+    </div>
+  </div>
+</section>
+
+<section class="gm-sec">
+  <h2>Buying a drone? <span class="gm-grad">Ask me first.</span></h2>
+  <p class="gm-sub">Not sure which drone to pick, or nervous about your first flight? Get friendly, honest advice on choosing and flying drones from our range.</p>
+  <div class="gm-grid">
+    <div class="gm-card"><div class="ic">💬</div><h3>Free buying advice</h3><p>Tell me what you want to film and I'll help you choose the right drone.</p><span class="gm-from">free</span></div>
+    <div class="gm-card"><div class="ic">🎓</div><h3>One-to-one beginner session</h3><p>Controls, safety and your first smooth shots, all in one hour.</p><span class="gm-from">£49</span></div>
+    <div class="gm-card"><div class="ic">🛒</div><h3>Shop drones &amp; accessories</h3><p>Drones, batteries, cases and more, all in our store.</p><a class="gm-from" href="/collections/all">Browse the shop →</a></div>
+  </div>
+</section>
+
+<section class="gm-cta">
+  <h2>Ready to see your place <span class="gm-grad">from the sky?</span></h2>
+  <p class="gm-sub" style="margin:0 auto 26px">Send an enquiry and we'll reply within 48 hours. UK now, and Poland on request.</p>
+  <a class="gm-btn" href="/pages/contact">Send an enquiry</a>
+</section>
+
+<p class="gm-fine">Paid filming bookings open once all flying registrations and insurance are confirmed. Enquiries are welcome now. All flights follow CAA rules and are weather-dependent.</p>
+<script>
+{
+  /* BUSY dates (YYYY-MM-DD) come from Jerzy's calendars. MÓZG keeps the file below up to date. */
+  const BUSY_URL = window.GM_BUSY_URL || "";
+  let busy = new Set();
+  const pad = n => String(n).padStart(2, "0");
+  const key = d => d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  const today = new Date(); today.setHours(0,0,0,0);
+  const minD = new Date(today); minD.setDate(minD.getDate() + 7);
+  const maxD = new Date(today); maxD.setDate(maxD.getDate() + 180);
+  let view = new Date(minD.getFullYear(), minD.getMonth(), 1);
+  let sel = null;
+  const $ = id => document.getElementById(id);
+  const days = $("gm-days"), month = $("gm-month");
+  function draw() {
+    month.textContent = view.toLocaleDateString("en-GB", { month: "long", year: "numeric" });
+    let h = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(d => "<span>" + d + "</span>").join("");
+    const first = (view.getDay() + 6) % 7;
+    for (let i = 0; i < first; i++) h += "<span></span>";
+    const n = new Date(view.getFullYear(), view.getMonth() + 1, 0).getDate();
+    for (let d = 1; d <= n; d++) {
+      const dt = new Date(view.getFullYear(), view.getMonth(), d), k = key(dt);
+      const off = dt < minD || dt > maxD || busy.has(k);
+      h += '<button type="button" data-k="' + k + '"' + (off ? " disabled" : "") + (sel === k ? ' class="sel"' : "") + (busy.has(k) ? ' title="Booked"' : "") + ">" + d + "</button>";
+    }
+    days.innerHTML = h;
+    $("gm-prev").disabled = view <= new Date(minD.getFullYear(), minD.getMonth(), 1);
+    $("gm-next").disabled = view >= new Date(maxD.getFullYear(), maxD.getMonth(), 1);
+  }
+  days.addEventListener("click", e => {
+    const b = e.target.closest("button[data-k]"); if (!b || b.disabled) return;
+    sel = b.dataset.k; $("gm-date").value = sel;
+    const [y, m, d] = sel.split("-").map(Number);
+    $("gm-picked").textContent = new Date(y, m - 1, d).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+    draw();
+  });
+  $("gm-prev").addEventListener("click", () => { view = new Date(view.getFullYear(), view.getMonth() - 1, 1); draw(); });
+  $("gm-next").addEventListener("click", () => { view = new Date(view.getFullYear(), view.getMonth() + 1, 1); draw(); });
+  $("gm-form").addEventListener("submit", e => {
+    if (!sel) { e.preventDefault(); $("gm-picked").textContent = "please pick a date first ↑"; return; }
+    if (!/myshopify|gadgetmode/.test(location.hostname)) { e.preventDefault(); $("gm-msg").style.display = "block"; e.target.reset(); sel = null; $("gm-picked").textContent = "tap a date on the calendar"; draw(); }
+  });
+  draw();
+  if (BUSY_URL) fetch(BUSY_URL).then(r => r.json()).then(a => { busy = new Set(a); draw(); }).catch(() => {});
+}
+</script>
+</div>
+
+<script src="orb.js"></script>
+</body></html>
